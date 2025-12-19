@@ -1,23 +1,18 @@
 import json
+from dotenv import load_dotenv
+import os
 import paho.mqtt.client as mqtt
 
-# # HiveMQ Cloud Broker Info
-# MQTT_BROKER = "956c885c91e44aa5aa4887252d14b70b.s1.eu.hivemq.cloud"
-# MQTT_PORT = 8883  # SSL/TLS port
-# MQTT_TOPIC = "logs/daily/user123"  # Change to your unique topic
-
-# # Publisher credentials
-# MQTT_USERNAME = "ishan"  # Publisher username
-# MQTT_PASSWORD = "Ishan_0803_"  # Publisher password
 
 # HiveMQ Cloud Broker Info
-MQTT_BROKER = "0aa9d7f4cf1a4046b1a4a6fbb91b0f2d.s1.eu.hivemq.cloud"
+load_dotenv()
+MQTT_BROKER = os.environ.get("MQTT_BROKER", "0.s1.eu.hivemq.cloud")
 MQTT_PORT = 8883  # SSL/TLS port
 MQTT_TOPIC = "logs/daily/user123"  # Same topic as publisher
 
 # Subscriber credentials
 MQTT_USERNAME = "hitanshi"  # Subscriber username
-MQTT_PASSWORD = "Hitanshi2025"  # Subscriber password
+MQTT_PASSWORD = ""  # Subscriber password
 
 # Publisher MQTT Client Setup
 def get_cowrie_logs(file_path):

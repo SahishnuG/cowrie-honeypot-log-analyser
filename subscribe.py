@@ -1,15 +1,17 @@
 import json
 import paho.mqtt.client as mqtt
 import time
-
+from dotenv import load_dotenv
+import os
+load_dotenv()
 # HiveMQ Cloud Broker Info
-MQTT_BROKER = "0aa9d7f4cf1a4046b1a4a6fbb91b0f2d.s1.eu.hivemq.cloud"
+MQTT_BROKER = os.environ.get("MQTT_BROKER", "0.s1.eu.hivemq.cloud")
 MQTT_PORT = 8883  # SSL/TLS port
 MQTT_TOPIC = "logs/daily/user123"  # Same topic as publisher
 
 # Subscriber credentials
 MQTT_USERNAME = "sahishnu"  # Subscriber username
-MQTT_PASSWORD = "Password123"  # Subscriber password
+MQTT_PASSWORD = "Password"  # Subscriber password
 
 # Callback when a message is received
 def on_message(client, userdata, msg):
