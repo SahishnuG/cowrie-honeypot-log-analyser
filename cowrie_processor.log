@@ -1,0 +1,208 @@
+2025-05-12 08:37:49,489 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 08:38:23,773 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 08:38:24,578 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 08:38:24,579 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 08:38:28,501 - cowrie_processor - ERROR - Failed to initialize Pinecone: init is no longer a top-level attribute of the pinecone package.
+
+Please create an instance of the Pinecone class instead.
+
+Example:
+
+    import os
+    from pinecone import Pinecone, ServerlessSpec
+
+    pc = Pinecone(
+        api_key=os.environ.get("PINECONE_API_KEY")
+    )
+
+    # Now do stuff
+    if 'my_index' not in pc.list_indexes().names():
+        pc.create_index(
+            name='my_index', 
+            dimension=1536, 
+            metric='euclidean',
+            spec=ServerlessSpec(
+                cloud='aws',
+                region='us-west-2'
+            )
+        )
+
+
+2025-05-12 08:38:28,512 - cowrie_processor - CRITICAL - Critical error in main process: init is no longer a top-level attribute of the pinecone package.
+
+Please create an instance of the Pinecone class instead.
+
+Example:
+
+    import os
+    from pinecone import Pinecone, ServerlessSpec
+
+    pc = Pinecone(
+        api_key=os.environ.get("PINECONE_API_KEY")
+    )
+
+    # Now do stuff
+    if 'my_index' not in pc.list_indexes().names():
+        pc.create_index(
+            name='my_index', 
+            dimension=1536, 
+            metric='euclidean',
+            spec=ServerlessSpec(
+                cloud='aws',
+                region='us-west-2'
+            )
+        )
+
+Traceback (most recent call last):
+  File "D:\Sahishnu\VIT\Sy\Sem 2\EDAI\main.py", line 354, in main
+    processor = CowrieLogProcessor()
+                ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sahishnu\VIT\Sy\Sem 2\EDAI\main.py", line 60, in __init__
+    pinecone.init(api_key=PINECONE_API_KEY, environment=PINECONE_ENVIRONMENT)
+  File "c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\pinecone\deprecation_warnings.py", line 39, in init
+    raise AttributeError(msg)
+AttributeError: init is no longer a top-level attribute of the pinecone package.
+
+Please create an instance of the Pinecone class instead.
+
+Example:
+
+    import os
+    from pinecone import Pinecone, ServerlessSpec
+
+    pc = Pinecone(
+        api_key=os.environ.get("PINECONE_API_KEY")
+    )
+
+    # Now do stuff
+    if 'my_index' not in pc.list_indexes().names():
+        pc.create_index(
+            name='my_index', 
+            dimension=1536, 
+            metric='euclidean',
+            spec=ServerlessSpec(
+                cloud='aws',
+                region='us-west-2'
+            )
+        )
+
+
+2025-05-12 08:58:54,576 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 08:59:12,344 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 08:59:12,706 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 08:59:12,707 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 09:00:08,994 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 09:00:09,000 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-11
+2025-05-12 09:00:09,000 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-11
+2025-05-12 09:00:09,000 - cowrie_processor - WARNING - Log file not found: /var/log/cowrie\cowrie.json.2025-05-11
+2025-05-12 09:00:09,000 - cowrie_processor - WARNING - No logs found for 2025-05-11, skipping processing
+2025-05-12 09:27:25,928 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 09:27:47,001 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 09:28:09,726 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 09:28:10,317 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 09:28:10,318 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 09:28:16,351 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 09:28:16,353 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-12
+2025-05-12 09:28:16,354 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-12
+2025-05-12 09:28:16,354 - cowrie_processor - WARNING - Log file not found: /cowrie.json.2025-05-12
+2025-05-12 09:28:16,354 - cowrie_processor - WARNING - No logs found for 2025-05-12, skipping processing
+2025-05-12 09:29:34,706 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 09:29:53,163 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 09:29:53,547 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 09:29:53,548 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 09:29:58,955 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 09:29:58,957 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-12
+2025-05-12 09:29:58,957 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-12
+2025-05-12 09:29:58,958 - cowrie_processor - WARNING - Log file not found: /cowrie.json.2025-05-12
+2025-05-12 09:29:58,958 - cowrie_processor - WARNING - No logs found for 2025-05-12, skipping processing
+2025-05-12 10:09:57,494 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 10:10:15,795 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 10:10:16,185 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 10:10:16,186 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 10:10:22,703 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 10:10:22,704 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-12
+2025-05-12 10:10:22,705 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-12
+2025-05-12 10:10:22,718 - cowrie_processor - INFO - Read 15 log entries for 2025-05-12
+2025-05-12 10:10:22,718 - cowrie_processor - INFO - Retrieving previous summaries before 2025-05-12 (up to 7 days)
+2025-05-12 10:10:22,719 - cowrie_processor - INFO - Retrieving previous security scripts from Pinecone
+2025-05-12 10:10:24,823 - cowrie_processor - INFO - Analyzing 15 log entries
+2025-05-12 10:10:24,835 - cowrie_processor - ERROR - Error analyzing logs: Missing some input keys: {'input'}
+2025-05-12 10:10:24,835 - cowrie_processor - INFO - Generating security script
+2025-05-12 10:10:24,837 - cowrie_processor - ERROR - Error generating security script: Missing some input keys: {'input'}
+2025-05-12 10:10:24,837 - cowrie_processor - INFO - Saving summary for 2025-05-12
+2025-05-12 10:10:24,838 - cowrie_processor - INFO - Summary saved to ./summaries\summary_2025-05-12.txt
+2025-05-12 10:10:24,838 - cowrie_processor - INFO - Saving security script for 2025-05-12
+2025-05-12 10:10:24,839 - cowrie_processor - INFO - Script saved to ./scripts\security_script_2025-05-12.sh
+2025-05-12 10:10:24,839 - cowrie_processor - INFO - Storing script for 2025-05-12 in Pinecone
+2025-05-12 10:10:25,258 - cowrie_processor - INFO - Successfully stored script in Pinecone
+2025-05-12 10:10:25,258 - cowrie_processor - INFO - Completed processing for 2025-05-12
+2025-05-12 10:22:15,395 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 10:22:33,440 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 10:22:33,812 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 10:22:33,813 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 10:22:40,089 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 10:22:40,091 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-12
+2025-05-12 10:22:40,092 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-12
+2025-05-12 10:22:40,092 - cowrie_processor - INFO - Read 15 log entries for 2025-05-12
+2025-05-12 10:22:40,093 - cowrie_processor - INFO - Retrieving previous summaries before 2025-05-12 (up to 7 days)
+2025-05-12 10:22:40,093 - cowrie_processor - INFO - Retrieving previous security scripts from Pinecone
+2025-05-12 10:22:41,676 - cowrie_processor - INFO - Analyzing 15 log entries
+2025-05-12 10:22:44,079 - langchain_google_genai.chat_models - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods..
+2025-05-12 10:22:46,468 - cowrie_processor - ERROR - Error analyzing logs: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-05-12 10:22:46,468 - cowrie_processor - INFO - Generating security script
+2025-05-12 10:22:46,469 - cowrie_processor - ERROR - Error generating security script: 'CowrieLogProcessor' object has no attribute 'script_generation_chain'
+2025-05-12 10:22:46,469 - cowrie_processor - INFO - Saving summary for 2025-05-12
+2025-05-12 10:22:46,469 - cowrie_processor - INFO - Summary saved to ./summaries\summary_2025-05-12.txt
+2025-05-12 10:22:46,469 - cowrie_processor - INFO - Saving security script for 2025-05-12
+2025-05-12 10:22:46,471 - cowrie_processor - INFO - Script saved to ./scripts\security_script_2025-05-12.sh
+2025-05-12 10:22:46,471 - cowrie_processor - INFO - Storing script for 2025-05-12 in Pinecone
+2025-05-12 10:22:46,783 - cowrie_processor - INFO - Successfully stored script in Pinecone
+2025-05-12 10:22:46,783 - cowrie_processor - INFO - Completed processing for 2025-05-12
+2025-05-12 10:26:22,643 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 10:26:40,318 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 10:26:40,652 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 10:26:40,652 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 10:26:46,396 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 10:26:46,399 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-12
+2025-05-12 10:26:46,399 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-12
+2025-05-12 10:26:46,399 - cowrie_processor - INFO - Read 15 log entries for 2025-05-12
+2025-05-12 10:26:46,399 - cowrie_processor - INFO - Retrieving previous summaries before 2025-05-12 (up to 7 days)
+2025-05-12 10:26:46,400 - cowrie_processor - INFO - Retrieving previous security scripts from Pinecone
+2025-05-12 10:26:47,913 - cowrie_processor - INFO - Analyzing 15 log entries
+2025-05-12 10:27:18,983 - cowrie_processor - ERROR - Error analyzing logs: Missing some input keys: {'previous_scripts', 'analysis'}
+2025-05-12 10:27:18,984 - cowrie_processor - INFO - Generating security script
+2025-05-12 10:27:18,984 - cowrie_processor - ERROR - Error generating security script: 'CowrieLogProcessor' object has no attribute 'script_generation_chain'
+2025-05-12 10:27:18,984 - cowrie_processor - INFO - Saving summary for 2025-05-12
+2025-05-12 10:27:18,985 - cowrie_processor - INFO - Summary saved to ./summaries\summary_2025-05-12.txt
+2025-05-12 10:27:18,985 - cowrie_processor - INFO - Saving security script for 2025-05-12
+2025-05-12 10:27:18,986 - cowrie_processor - INFO - Script saved to ./scripts\security_script_2025-05-12.sh
+2025-05-12 10:27:18,986 - cowrie_processor - INFO - Storing script for 2025-05-12 in Pinecone
+2025-05-12 10:27:19,334 - cowrie_processor - INFO - Successfully stored script in Pinecone
+2025-05-12 10:27:19,334 - cowrie_processor - INFO - Completed processing for 2025-05-12
+2025-05-12 10:46:39,572 - cowrie_processor - INFO - Initializing CowrieLogProcessor
+2025-05-12 10:46:57,196 - tensorflow - WARNING - From c:\Users\gsahi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-05-12 10:46:57,568 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-05-12 10:46:57,568 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-12 10:47:03,880 - cowrie_processor - INFO - Successfully connected to Pinecone index: cowrie-security-scripts
+2025-05-12 10:47:03,882 - cowrie_processor - INFO - Processing Cowrie logs for 2025-05-12
+2025-05-12 10:47:03,883 - cowrie_processor - INFO - Reading Cowrie logs for date: 2025-05-12
+2025-05-12 10:47:03,883 - cowrie_processor - INFO - Read 15 log entries for 2025-05-12
+2025-05-12 10:47:03,883 - cowrie_processor - INFO - Retrieving previous summaries before 2025-05-12 (up to 7 days)
+2025-05-12 10:47:03,884 - cowrie_processor - INFO - Retrieving previous security scripts from Pinecone
+2025-05-12 10:47:05,726 - cowrie_processor - INFO - Analyzing 15 log entries
+2025-05-12 10:47:16,378 - cowrie_processor - INFO - Generating security script
+2025-05-12 10:47:25,905 - cowrie_processor - INFO - Saving summary for 2025-05-12
+2025-05-12 10:47:25,905 - cowrie_processor - INFO - Summary saved to ./summaries\summary_2025-05-12.txt
+2025-05-12 10:47:25,906 - cowrie_processor - INFO - Saving security script for 2025-05-12
+2025-05-12 10:47:25,906 - cowrie_processor - INFO - Script saved to ./scripts\security_script_2025-05-12.sh
+2025-05-12 10:47:25,907 - cowrie_processor - INFO - Storing script for 2025-05-12 in Pinecone
+2025-05-12 10:47:27,120 - cowrie_processor - INFO - Successfully stored script in Pinecone
+2025-05-12 10:47:27,121 - cowrie_processor - INFO - Completed processing for 2025-05-12

@@ -1,0 +1,1 @@
+Run main.py in the same dir as your cowrie logs (or edit COWRIE_LOG_DIR env var)

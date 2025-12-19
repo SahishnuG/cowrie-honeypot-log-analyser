@@ -1,0 +1,16 @@
+2025-03-04T17:22:54.121077Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist']
+2025-03-04T17:22:54.575409Z [-] Removing stale pidfile /home/cowrie/cowrie/var/run/cowrie.pid
+2025-03-04T17:22:54.576317Z [-] Python Version 3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]
+2025-03-04T17:22:54.576370Z [-] Twisted Version 24.11.0
+2025-03-04T17:22:54.576392Z [-] Cowrie Version 2.6.1
+2025-03-04T17:22:54.579960Z [-] Loaded output engine: jsonlog
+2025-03-04T17:22:54.581716Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 24.11.0 (/home/cowrie/cowrie/cowri>2025-03-04T17:22:54.581867Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreac>2025-03-04T17:22:54.588745Z [-] CowrieSSHFactory starting on 2222
+2025-03-04T17:22:54.589769Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFa>2025-03-04T17:22:54.663618Z [-] Ready to accept SSH connections
+2025-03-04T17:23:02.970123Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha1
+2025-03-04T17:23:02.970408Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha256
+2025-03-04T17:23:02.971251Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 127.0.0.1:54830 (127.0.0.1:2222) [ses>2025-03-04T17:23:02.972351Z [HoneyPotSSHTransport,0,127.0.0.1] Remote SSH version: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu>2025-03-04T17:23:02.977204Z [HoneyPotSSHTransport,0,127.0.0.1] SSH client hassh fingerprint: aae6b9604f6f3356543709a376>2025-03-04T17:23:02.978515Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ss>2025-03-04T17:23:02.978667Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' >2025-03-04T17:23:02.978756Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' >2025-03-04T17:23:03.032202Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-03-04T17:23:03.032789Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-03-04T17:23:03.034701Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'none'
+2025-03-04T17:23:09.492401Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-03-04T17:23:09.492877Z [HoneyPotSSHTransport,0,127.0.0.1] Could not read etc/userdb.txt, default database activated2025-03-04T17:23:09.496737Z [HoneyPotSSHTransport,0,127.0.0.1] login attempt [b'cowrie'/b'Password123'] failed
+2025-03-04T17:23:10.506059Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
